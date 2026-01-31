@@ -1,0 +1,89 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #000000, #333333);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Sections */
+section {
+    background: #f8f8f8;
+    margin: 25px auto;
+    padding: 30px;
+    width: 80%;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 15px;
+    color: #111;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+/* Paragraphs */
+section p {
+    color: #000;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Default list */
+ul {
+    padding-left: 20px;
+}
+
+/* Skills Section */
+#skills ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+#skills li {
+    background: #ffffff;
+    color: #222;
+    margin: 12px auto;
+    padding: 12px 16px;
+    width: 65%;
+    border-radius: 8px;
+    font-weight: 500;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
